@@ -1,0 +1,4 @@
+[submodule "docs/vendor/rubics-cube"]
+	path = docs/vendor/rubics-cube
+	url = git@github.com:cprima-agents/rag-md.git
+	branch = rubiks-cube
